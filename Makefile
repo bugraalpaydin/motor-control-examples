@@ -9,7 +9,7 @@ RM			   := rm -r
 FILE 		   := file 
 
 C_SOURCES := $(shell find src/ -type f -name '*.c')
-C_SOURCES += $(shell find libs/ -type f -name '*.c')
+C_SOURCES += $(shell find libs/STM32G4xx_HAL_Driver -type f -name '*.c')
 
 INC_DIRS := $(shell find src -type d)
 INCLUDES := $(addprefix -I,$(INC_DIRS))

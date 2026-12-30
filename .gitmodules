@@ -1,0 +1,3 @@
+[submodule "motor-control-lib"]
+	path = libs/motor-control-lib
+	url = git@github.com:bugraalpaydin/motor-control-lib.git
