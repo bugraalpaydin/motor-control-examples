@@ -1,0 +1,73 @@
+#ifndef PINS_H
+#define PINS_H
+
+#include "stm32g4xx_hal.h"
+
+void Error_Handler(void);
+
+#define PWM1_GPIO_Port GPIOA
+#define PWM1_Pin GPIO_PIN_8
+#define PWM1N_GPIO_Port GPIOB
+#define PWM1N_Pin GPIO_PIN_13
+#define PWM2_GPIO_Port GPIOA
+#define PWM2_Pin GPIO_PIN_9
+#define PWM2N_GPIO_Port GPIOB
+#define PWM2N_Pin GPIO_PIN_14
+#define PWM3_GPIO_Port GPIOA
+#define PWM3_Pin GPIO_PIN_10
+#define PWM3N_GPIO_Port GPIOB
+#define PWM3N_Pin GPIO_PIN_15
+
+#define ZERO_CROSSING_TO_MCU_Pin GPIO_PIN_13
+#define ZERO_CROSSING_TO_MCU_GPIO_Port GPIOC
+#define LED_1_Pin GPIO_PIN_14
+#define LED_1_GPIO_Port GPIOC
+#define LED_2_Pin GPIO_PIN_15
+#define LED_2_GPIO_Port GPIOC
+#define ADC_VOLTAGE_DC_BUS_Pin GPIO_PIN_0
+#define ADC_VOLTAGE_DC_BUS_GPIO_Port GPIOA
+#define ADC_VOLTAGE_U_Pin GPIO_PIN_1
+#define ADC_VOLTAGE_U_GPIO_Port GPIOA
+#define ADC_CURRENT_U_Pin GPIO_PIN_2
+#define ADC_CURRENT_U_GPIO_Port GPIOA
+#define ADC_VOLTAGE_V_Pin GPIO_PIN_3
+#define ADC_VOLTAGE_V_GPIO_Port GPIOA
+#define ADC_CURRENT_V_Pin GPIO_PIN_4
+#define ADC_CURRENT_V_GPIO_Port GPIOA
+#define ADC_NTC_1_Pin GPIO_PIN_6
+#define ADC_NTC_1_GPIO_Port GPIOA
+#define ADC_NTC_2_Pin GPIO_PIN_7
+#define ADC_NTC_2_GPIO_Port GPIOA
+#define ADC_VOLTAGE_W_Pin GPIO_PIN_4
+#define ADC_VOLTAGE_W_GPIO_Port GPIOC
+#define ADC_CURRENT_W_Pin GPIO_PIN_0
+#define ADC_CURRENT_W_GPIO_Port GPIOB
+#define ADC_CURRENT_TOTAL_Pin GPIO_PIN_1
+#define ADC_CURRENT_TOTAL_GPIO_Port GPIOB
+#define ISOLATED_GPIO_OUT_Pin GPIO_PIN_2
+#define ISOLATED_GPIO_OUT_GPIO_Port GPIOB
+#define ISOLATED_GPIO_IN_Pin GPIO_PIN_12
+#define ISOLATED_GPIO_IN_GPIO_Port GPIOB
+#define ENCODER_A_Pin GPIO_PIN_6
+#define ENCODER_A_GPIO_Port GPIOC
+#define EEPROM_I2C_SCL_Pin GPIO_PIN_15
+#define EEPROM_I2C_SCL_GPIO_Port GPIOA
+#define ENCODER_B_Pin GPIO_PIN_5
+#define ENCODER_B_GPIO_Port GPIOB
+#define EXTERNAL_WDG_WDI_Pin GPIO_PIN_6
+#define EXTERNAL_WDG_WDI_GPIO_Port GPIOB
+#define EEPROM_I2C_SDA_Pin GPIO_PIN_7
+#define EEPROM_I2C_SDA_GPIO_Port GPIOB
+#define EEPROM_WC_Pin GPIO_PIN_9
+#define EEPROM_WC_GPIO_Port GPIOB
+
+#define LED1_ON()     HAL_GPIO_WritePin(LED_1_GPIO_Port, LED_1_Pin, GPIO_PIN_SET)
+#define LED1_OFF()    HAL_GPIO_WritePin(LED_1_GPIO_Port, LED_1_Pin, GPIO_PIN_RESET)
+#define LED1_TOGGLE() HAL_GPIO_TogglePin(LED_1_GPIO_Port, LED_1_Pin)
+#define LED2_ON()     HAL_GPIO_WritePin(LED_2_GPIO_Port, LED_2_Pin, GPIO_PIN_SET)
+#define LED2_OFF()    HAL_GPIO_WritePin(LED_2_GPIO_Port, LED_2_Pin, GPIO_PIN_RESET)
+#define LED2_TOGGLE() HAL_GPIO_TogglePin(LED_2_GPIO_Port, LED_2_Pin)
+
+#define WATCHDOG_FEED() HAL_GPIO_TogglePin(EXTERNAL_WDG_WDI_GPIO_Port, EXTERNAL_WDG_WDI_Pin)
+
+#endif
