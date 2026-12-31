@@ -18,6 +18,10 @@ INCLUDES += -Ilibs/CMSIS/Device/ST/STM32G4xx/Include
 INCLUDES += -Ilibs/STM32G4xx_HAL_Driver/Inc 
 INCLUDES += -Ilibs/CMSIS/Include
 
+include libs/motor-control-lib/motor-control-lib.mk
+C_SOURCES += $(MCL_SOURCES)
+INCLUDES  += $(MCL_INCLUDES)
+
 # INCLUDES := \
 # 	-Isrc/board/adc   					     \
 # 	-Isrc/board/clock 					     \
